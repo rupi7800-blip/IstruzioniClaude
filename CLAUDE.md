@@ -7,3 +7,5 @@
 - Opus (`advisor`) è in stand-by: lo si invoca solo per decisioni chiave e per la firma finale dei diff.
   Non sprecare il suo contesto su lavoro di routine.
 - Scelte rapide e deterministiche (scelta tool, percorso, retry) le decide direttamente Sonnet, senza sotto-agenti.
+- Compattazione automatica a 400k token (equivale a `/autocompact 400k`): è impostata in
+  `.claude/settings.json` con `autoCompactWindow`. Vale solo in Claude Code.
