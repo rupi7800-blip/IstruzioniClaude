@@ -12,9 +12,10 @@
 
 # Licenza d'uso privato (obbligatoria)
 
-- Tutti i progetti di Roberto Fadini (rupi7800-blip) sono coperti dalla licenza `LICENSE` di questo repository
-  (IstruzioniClaude è la copia originale): solo uso privato; vietato copiare, modificare, condividere o
-  commercializzare senza autorizzazione scritta di Roberto; l'autore va sempre citato.
+- Tutti i progetti di Roberto (utente GitHub rupi7800-blip) sono coperti dalla licenza `LICENSE` di questo repository
+  (IstruzioniClaude è la copia originale): solo uso privato; si può copiare, modificare e migliorare solo per uso
+  personale; vietato condividere o commercializzare senza autorizzazione scritta di Roberto; l'autore va sempre citato
+  con il nome utente GitHub «rupi7800-blip» (mai con nome e cognome).
 - Ogni nuovo progetto deve avere `LICENSE` nella radice, copiato da IstruzioniClaude **senza modificarlo**.
   Se il progetto è derivato da codice di terzi, non sovrascrivere la loro licenza: fermarsi e chiedere a Roberto.
 - Appena la licenza è inserita, confermare a Roberto in una riga: «Licenza ricevuta e inserita in <progetto>».
