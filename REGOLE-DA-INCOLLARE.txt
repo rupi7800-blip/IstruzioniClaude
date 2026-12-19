@@ -11,6 +11,7 @@ Prima di tutto, salva le regole nel progetto, così valgono anche nelle prossime
 2. Aggiungi alla sessione il repository rupi7800-blip/IstruzioniClaude e copia nella radice del progetto CLAUDE.md e la cartella .claude/ (impostazioni, agenti, comando /regole).
    Se il progetto ha già un suo CLAUDE.md, non sostituirlo: aggiungi le regole in fondo come sezione "## Regole di consumo e ruoli". Non sovrascrivere file già presenti in .claude/ senza chiedermelo.
    Se non riesci a raggiungere IstruzioniClaude, crea CLAUDE.md con le regole scritte sopra.
-3. Fai commit sul ramo di lavoro, push e apri la pull request verso il ramo principale del progetto. Dimmi il link: la unisco io.
+3. Licenza: copia nella radice del progetto anche il file LICENSE di IstruzioniClaude, senza modificarlo. Se esiste già una licenza di terzi, non sovrascriverla e chiedimi cosa fare. Aggiungi al CLAUDE.md del progetto la sezione "Licenza d'uso privato (obbligatoria)" presente nel CLAUDE.md di IstruzioniClaude.
+4. Fai commit sul ramo di lavoro, push e apri la pull request verso il ramo principale del progetto. Dimmi il link: la unisco io.
 
-Conferma in una riga le regole applicate e il link della pull request, poi aspetta il mio compito.
+Conferma in una riga le regole applicate, che hai ricevuto e inserito la licenza («Licenza ricevuta e inserita in <progetto>») e il link della pull request, poi aspetta il mio compito.
