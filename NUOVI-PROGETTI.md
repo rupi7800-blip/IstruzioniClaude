@@ -6,6 +6,7 @@ Le regole valgono solo nei progetti che contengono questi file nella radice:
 - `.claude/settings.json` → il modello principale (Sonnet)
 - `.claude/agents/` → gli agenti `search`, `grep`, `audit`, `advisor`
 - `.claude/commands/regole.md` → il comando `/regole`
+- `LICENSE` → la licenza d'uso privato (copiata da qui, senza modifiche)
 
 Claude Code li legge da solo all'inizio di ogni sessione, ma **solo** se sono
 nel ramo principale del progetto. Questo repository (IstruzioniClaude) è la
@@ -18,6 +19,7 @@ copia originale.
    Claude applica subito le regole, copia i file da IstruzioniClaude nel
    progetto e apre la pull request. Se il progetto ha già un suo `CLAUDE.md`,
    le regole vengono aggiunte in fondo senza sostituirlo.
+   Claude deve anche confermarti che ha ricevuto e inserito la licenza.
 3. Su GitHub unisci la pull request nel ramo principale (di solito `main`).
 4. Dalla sessione successiva le regole sono attive da sole: non serve più
    incollare il testo, basta `/regole` se vuoi richiamarle.
